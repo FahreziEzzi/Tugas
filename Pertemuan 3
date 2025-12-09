@@ -1,0 +1,71 @@
+<?php
+
+echo "<h2>Tugas 1 — Array + Foreach</h2>";
+
+$barang = ["Pensil", "Buku", "Penghapus", "Pulpen", "Penggaris"];
+
+echo "Daftar Barang:<br>";
+foreach ($barang as $item) {
+    echo "- $item <br>";
+}
+
+
+
+echo "<hr>";
+echo "<h2>Tugas 2 — Sorting</h2>";
+
+$mahasiswa = ["Doni", "Aulia", "Citra", "Bima", "Eko"];
+
+echo "Sebelum Sort:<br>";
+print_r($mahasiswa);
+
+sort($mahasiswa);
+
+echo "<br><br>Sesudah Sort:<br>";
+print_r($mahasiswa);
+
+
+
+echo "<hr>";
+echo "<h2>Tugas 3 — Array Asosiatif (Biodata)</h2>";
+
+$biodata = [
+    "nama" => "Muhammad Fajar",
+    "umur" => 19,
+    "alamat" => "Bandung",
+    "hobi" => "Ngoding"
+];
+
+foreach ($biodata as $key => $value) {
+    echo ucfirst($key) . ": $value <br>";
+}
+
+
+
+echo "<hr>";
+echo "<h2>Tugas 4 — Array Multidimensi (Tabel Produk)</h2>";
+
+$produk = [
+    ["nama" => "Teh Kotak", "harga" => 5000, "stok" => 20],
+    ["nama" => "Roti Coklat", "harga" => 8000, "stok" => 15],
+    ["nama" => "Indomie", "harga" => 3500, "stok" => 50],
+];
+
+echo "<table border='1' cellpadding='8' cellspacing='0'>
+        <tr>
+            <th>Nama Produk</th>
+            <th>Harga</th>
+            <th>Stok</th>
+        </tr>";
+
+foreach ($produk as $p) {
+    echo "<tr>
+            <td>{$p['nama']}</td>
+            <td>{$p['harga']}</td>
+            <td>{$p['stok']}</td>
+          </tr>";
+}
+
+echo "</table>";
+
+?>
